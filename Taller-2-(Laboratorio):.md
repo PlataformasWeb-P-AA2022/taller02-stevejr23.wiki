@@ -11,7 +11,9 @@
 * [Características de la nube de Google](http://e-forma.kzgunea.eus/mod/book/view.php?id=11516&chapterid=20014)
 * [Servicios de Google](https://www.digitalmenta.com/sem/los-10-mejores-productos-de-google/)
 * [Productos de Google Cloud](https://cloud.google.com/products?hl=es-419#section-2)
+* [Servicios de Google Cloud](https://ed.team/blog/servicios-de-google-cloud-platform-gcp-que-debes-conocer)
 * [Red Hat Cloud Suite](https://www.redhat.com/es/technologies/cloud-computing/cloud-suite)
 * [Servicios de nube de Red Hat](https://www.redhat.com/es/technologies/cloud-computing/openshift/cloud-services)
+
 
 
